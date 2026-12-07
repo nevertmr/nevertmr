@@ -4,7 +4,7 @@
 ### 🚀About Me
 
 - Studying to become an **AI researcher**; interested in LLM alignment tuning, quantization, etc.
-- B.S. in EE & CS (GPA 4.3/4.5, **Ranked 1st**).
+- B.Eng. in EE & CS (GPA 4.3/4.5, **Ranked 1st**).
 - Interested in open-source contributions.
   - [EleutherAI/lm-evaluation-harness #3654](https://github.com/EleutherAI/lm-evaluation-harness/pull/3654) (shipped in v0.4.12)
   - [dropbox/hqq #174](https://github.com/dropbox/hqq/pull/174)
@@ -34,7 +34,7 @@
 
 | Period | Experience |
 | ------ | ---------- |
-| Jun 2026 - Aug 2026 | **Summer Research Intern** @ [AAI Lab, KAIST](https://aai.kaist.ac.kr/) |
+| Jun 2026 - Aug 2026 | **Research Intern** @ [AAI Lab, KAIST](https://aai.kaist.ac.kr/) |
 | Oct 2025 - Apr 2026 | **AI Engineer** @ [Nota AI](https://nota.ai/) |
 | Aug 2025 - Oct 2025 | **Hugging Face Open Source Contributor** @ [OSSCA](https://www.contribution.ac/) |
 | May 2025 - Aug 2025 | **AI Research Engineer** @ [Upstage](https://www.upstage.ai/) |
